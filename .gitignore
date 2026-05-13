@@ -1,0 +1,26 @@
+# Compiled binary
+tuiget
+
+# Go toolchain
+/vendor/
+*.test
+*.out
+coverage.html
+
+# Module download cache (not committed; restored by `go mod download`)
+# go.sum is intentionally tracked — it pins dependency hashes.
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# Pasted / scratch files
+*.png
+*.jpg
+*.jpeg
